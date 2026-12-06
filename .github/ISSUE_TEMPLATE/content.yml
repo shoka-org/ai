@@ -1,0 +1,38 @@
+name: 本文の誤り・改善提案
+description: 誤り、古い情報、分かりにくい箇所、加えたい内容を報告する
+labels: ["content"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: 該当箇所
+      description: ファイル名と節（例 contents/ja/00-preface.md「本書の構成」）
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 種類
+      options:
+        - 事実の誤り・古い情報
+        - 分かりにくい・説明不足
+        - 内容の追加提案
+        - 誤字・表記
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 内容
+      description: 何が問題で、どう直すとよいと考えるか
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: 根拠となる文献
+      description: DOI、arXiv ID、URL など（分かる範囲で）
+  - type: markdown
+    attributes:
+      value: |
+        個人のプライバシーに関わる情報や、未公開の研究データは書かないでください。

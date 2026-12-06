@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "この教科書を引用する場合は、以下の情報を使用してください。"
+type: book
+title: "AI"
+abstract: "知能とは何かから、機械学習・深層学習・生成 AI、安全性と応用までを体系的に扱うオープンソース教科書（Shoka 所蔵）。"
+authors:
+  - name: "The Shoka AI Contributors"
+repository-code: "https://github.com/shoka-org/ai"
+url: "https://shoka-org.github.io/ai/"
+license: CC0-1.0
+keywords:
+  - artificial intelligence
+  - machine learning
+  - deep learning
+  - open textbook
+  - open educational resources

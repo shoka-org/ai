@@ -1,0 +1,25 @@
+name: 執筆・査読に参加したい
+description: 担当したい分野や、できることを伝える
+labels: ["join"]
+body:
+  - type: textarea
+    id: interest
+    attributes:
+      label: 関わりたい分野・章
+    validations:
+      required: true
+  - type: checkboxes
+    id: roles
+    attributes:
+      label: できること
+      options:
+        - label: 本文の執筆
+        - label: 専門的な査読
+        - label: 図版の作成
+        - label: 翻訳
+        - label: サイト・スクリプトの開発
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景（任意）
+      description: 専門分野や経験など、差し支えない範囲で。公開されます。

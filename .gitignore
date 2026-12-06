@@ -1,0 +1,4 @@
+node_modules
+.DS_Store
+# publication/ の生成物
+publication/dist
