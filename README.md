@@ -5,7 +5,7 @@
 
 - 読む: https://shoka-org.github.io/ai/
 - 本文: [`contents/ja/`](contents/ja/)
-- 状態: **執筆準備中**（骨格と章立てのたたき台のみ）
+- 状態: **初稿**（全 13 章に AI による出典つきの初稿あり。専門家の査読待ち）
 
 ## Overview
 
